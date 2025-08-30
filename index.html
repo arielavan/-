@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>מועדון ספורט "אריה לבן"</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #7ea7e6 0%, #b7cdf2 100%);
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 1.5rem 2rem 1.5rem 0;
+            background: #fff;
+            border-bottom: 4px solid #b91c1c;
+            box-shadow: 0 4px 16px rgba(185,28,28,0.07);
+        }
+        header img {
+            max-width: 100px;
+            margin-left: 2rem;
+            border-radius: 50%;
+            border: 3px solid #b91c1c;
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        header h1 {
+            color: #b91c1c;
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            font-weight: bold;
+            text-shadow: 1px 1px 0 #fff, 2px 2px 8px #7ea7e6;
+        }
+        main {
+            max-width: 900px;
+            margin: 2.5rem auto;
+            padding: 0 1rem;
+        }
+        section {
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 4px 24px rgba(13, 71, 161, 0.10);
+            margin-bottom: 2.5rem;
+            padding: 2.2rem 2rem 1.5rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+        h2 {
+            color: #b91c1c;
+            margin-top: 0;
+            font-size: 2rem;
+            border-right: 6px solid #b91c1c;
+            padding-right: 0.7rem;
+            background: linear-gradient(90deg, #7ea7e6 60%, #fff 100%);
+            border-radius: 0 12px 12px 0;
+            display: inline-block;
+            margin-bottom: 1.2rem;
+        }
+        ul {
+            padding-right: 1.5rem;
+        }
+        ul li {
+            margin-bottom: 0.7rem;
+            font-size: 1.1rem;
+        }
+        ul li::before {
+            content: "★ ";
+            color: #7ea7e6;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .gallery img {
+            width: 100%;
+            border-radius: 14px;
+            box-shadow: 0 4px 16px rgba(13, 71, 161, 0.13);
+            border: 3px solid #e3edfa;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .gallery img:hover {
+            transform: scale(1.04) rotate(-1deg);
+            box-shadow: 0 8px 32px rgba(13, 71, 161, 0.18);
+            border-color: #b91c1c;
+        }
+        .elin-link {
+            display: inline-block;
+            margin: 2rem auto 0 auto;
+            padding: 0.9rem 2.2rem;
+            background: linear-gradient(90deg, #b91c1c 60%, #7ea7e6 100%);
+            color: #fff;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.25rem;
+            letter-spacing: 1px;
+            box-shadow: 0 2px 8px rgba(185,28,28,0.10);
+            transition: background 0.2s, box-shadow 0.2s;
+        }
+        .elin-link:hover {
+            background: linear-gradient(90deg, #7ea7e6 60%, #b91c1c 100%);
+            box-shadow: 0 4px 16px rgba(21,101,192,0.13);
+        }
+        .contact-info {
+            margin-top: 1.5rem;
+            padding: 1.2rem;
+            background: linear-gradient(90deg, #e3edfa 70%, #b3cfff 100%);
+            border-radius: 10px;
+            color: #0d47a1;
+            font-weight: bold;
+            text-align: center;
+            font-size: 1.5rem;
+            box-shadow: 0 2px 8px rgba(13, 71, 161, 0.07);
+        }
+        footer {
+            text-align: center;
+            padding: 1.2rem;
+            background: #b91c1c;
+            color: #fff;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+            border-top-left-radius: 18px;
+            border-top-right-radius: 18px;
+            margin-top: 3rem;
+        }
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 1rem;
+            }
+            header img {
+                margin-left: 0;
+                margin-bottom: 1rem;
+            }
+            main {
+                padding: 0 0.2rem;
+            }
+            section {
+                padding: 1.2rem 0.5rem 1rem 0.5rem;
+            }
+            h2 {
+                font-size: 1.3rem;
+                padding-right: 0.4rem;
+            }
+            .contact-info {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="c:/Users/mikel/Downloads/logo.jpeg.jpeg" alt="סמל מועדון אריה לבן">
+    <h1>מועדון ספורט "אריה לבן"</h1>
+</header>
+
+<main>
+    <section>
+        <h2>למה לבחור בג'ודו?</h2>
+        <p>
+            ג'ודו הוא הרבה יותר מספורט – הוא דרך חיים שמעצימה את הגוף והנפש. דרך האימונים, הילדים והנוער לומדים להציב מטרות, להתמיד ולהתגבר על אתגרים. ג'ודו מחזק את הביטחון העצמי, משפר את הכושר הגופני, הגמישות והקואורדינציה, ומעניק כלים להתמודדות עם מצבים מורכבים. בנוסף, הספורט מקנה ערכים של כבוד הדדי, חברות, עזרה לזולת וספורטיביות, ומאפשר לכל אחד ואחת למצוא את מקומם בקבוצה תומכת ומפרגנת. ג'ודו הוא מסע של התפתחות אישית וחברתית, המלווה את הספורטאים לאורך כל חייהם, ומעניק להם תחושת שייכות, הישגיות והנאה.
+        </p>
+    </section>
+
+    <section>
+        <h2>קצת עלינו</h2>
+        <p>
+            מועדון ספורט "אריה לבן" הוא בית חם לספורטאים צעירים וותיקים, הפועל כבר שנים רבות באזור הצפון. המועדון מנוהל על ידי אלוף אוקראינה וסגן אלוף ברית המועצות, ומציע מסגרת מקצועית, ערכית ותומכת לכל גיל ורמה. צוות המאמנים שלנו כולל ספורטאים עטורי הישגים, בעלי ניסיון עשיר בהדרכה ובהובלת קבוצות למצוינות. בוגרי המועדון זכו בתארים לאומיים ובינלאומיים, אימנו אלופי ישראל, זוכי גביעי אירופה ומדליסטים מאליפויות עולם, והפכו לדמויות מופת בקהילה. אנו מאמינים שכל ילד וילדה יכולים להצליח, להתפתח ולפרוץ גבולות – בעזרת עבודה קשה, אמונה בעצמם וליווי אישי לאורך כל הדרך. אצלנו כל מתאמן זוכה ליחס אישי, אווירה משפחתית ותמיכה מקצועית, והופך לחלק מקהילה מנצחת.
+        </p>
+    </section>
+
+    <section>
+        <h2>הערכים שמובילים אותנו</h2>
+        <ul>
+            <li>כבוד – יחס מכבד לכל אדם, על המזרן ומחוצה לו. הכבוד בא לידי ביטוי בהתנהגות, בשפה ובקבלת השונה.</li>
+            <li>חברות – אווירה משפחתית ותומכת, עזרה הדדית, שיתוף פעולה ועידוד אחד את השני להצלחה משותפת.</li>
+            <li>דבקות במטרה – התמדה, נחישות ואמונה בדרך, גם כשקשה. אצלנו לומדים להציב מטרות ולהשיג אותן בעבודה קשה.</li>
+            <li>משמעת עצמית – פיתוח אחריות אישית, עמידה בזמנים, הקשבה למאמן ולחברים, ושמירה על כללי המועדון.</li>
+            <li>הגינות וספורטיביות – לדעת לנצח בכבוד ולהפסיד בכבוד, לפרגן ליריב ולשמור על רוח ספורטיבית בכל מצב.</li>
+            <li>מנהיגות ודוגמה אישית – כל ספורטאי הוא דמות לחיקוי, המוביל את חבריו בהתנהגות חיובית ובערכים.</li>
+            <li>שאיפה למצוינות – חתירה מתמדת לשיפור עצמי, הצבת יעדים חדשים והגשמת חלומות אישיים וקבוצתיים.</li>
+            <li>קהילתיות – חיבור אמיתי בין הספורטאים, המשפחות והמאמנים, ותרומה לקהילה המקומית.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>סניפי המועדון</h2>
+        <ul>
+            <li>קריית ים – מתנ"ס מנדל</li>
+            <li>קריית ביאליק – אולם דפנה 54</li>
+            <li>קריית אתא – מרכז שביט</li>
+            <li>קריית מוצקין – בית ספר נווה גנים</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>הספורטאים שלנו</h2>
+        <div class="gallery">
+            <img src="c:/Users/mikel/OneDrive/מסמכים/jpg/athlete1.jpg.jpeg" alt="ספורטאי 1">
+            <img src="c:/Users/mikel/OneDrive/מסמכים/jpg/athlete2.jpg.jpeg" alt="ספורטאי 2">
+            <img src="c:/Users/mikel/OneDrive/מסמכים/jpg/athlete3.lpg.jpeg" alt="ספורטאי 3">
+        </div>
+    </section>
+
+    <section class="contact-info">
+        לאוניד: 052-3831853 | מקסים: 052-6414030
+    </section>
+
+    <div style="text-align:center;">
+        <a class="elin-link" href="https://elin.co.il" target="_blank" rel="noopener">מעבר לאתר אלין</a>
+    </div>
+</main>
+
+<footer>
+    © 2025 מועדון ספורט "אריה לבן" | כל
